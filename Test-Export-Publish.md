@@ -13,9 +13,9 @@
 
 [导出项目的Godot官方文档](https://docs.godotengine.org/zh-cn/stable/tutorials/export/exporting_projects.html)
 
-在导出窗口的 *资源* 选项卡中，选择导出模式 *“导出选定场景（和依赖关系）”*，然后选择mod功能的场景（如果某些场景依赖于其他场景，则也会添加依赖关系）。
+在导出窗口的 *资源(`Resources`)* 选项卡中，选择导出模式 *"导出选定场景（和依赖关系）(`Export selected scenes (and dependencies)`)"*，然后选择mod功能的场景（如果某些场景依赖于其他场景，则也会添加依赖关系）。
 
-接着，单击 ***导出PCK/Zip*** 将mod导出为 ***Zip*** 文件（而不是单击 ***导出项目***）
+接着，点击 ***导出PCK/Zip(`Export PCK/Zip`)*** 将mod导出为 ***Zip*** 文件（并不是***导出项目***）
 
 *Et voila*，你的mod已经导出成功了，你可以把它放在与可执行文件相同的文件夹中，以在游戏中测试它。
 
